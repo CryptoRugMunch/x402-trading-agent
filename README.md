@@ -2,6 +2,8 @@
 
 **An autonomous crypto trading agent that checks token risk before every trade — powered by [Rug Munch Intelligence](https://cryptorugmunch.app) via x402 payments.**
 
+[![Coinbase x402 Ecosystem](https://img.shields.io/badge/Coinbase_x402-listed-blue?logo=coinbase)](https://github.com/coinbase/x402/blob/main/services/rug-munch-intelligence/metadata.json)
+
 > No API keys. No subscriptions. Just pay-per-request with USDC on Base or Solana.
 
 ## What This Does
