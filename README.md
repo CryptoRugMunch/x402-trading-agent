@@ -1,6 +1,6 @@
 # x402 Safe Trading Agent 🛡️
 
-**An autonomous crypto trading agent that checks token risk before every trade — powered by [Rug Munch Intelligence](https://cryptorugmunch.app) via x402 payments.**
+**An autonomous crypto trading agent that checks token risk before every trade — powered by [Marcus Rug Intel](https://cryptorugmunch.app) via x402 payments.**
 
 [![Coinbase x402 Ecosystem](https://img.shields.io/badge/Coinbase_x402-listed-blue?logo=coinbase)](https://github.com/coinbase/x402/blob/main/services/rug-munch-intelligence/metadata.json)
 
@@ -11,7 +11,7 @@
 ```
 Agent sees token opportunity
     ↓
-Pays $0.04 USDC via x402 → Rug Munch risk check
+Pays $0.04 USDC via x402 → Marcus Rug Intel risk check
     ↓
 Risk score 85+ → SKIP (saved from rug pull)
 Risk score < 40 → TRADE (with confidence)
@@ -40,7 +40,7 @@ With x402: **hit the endpoint, pay per request, get data**. Your agent handles e
 │  Find services  Pay & check    Buy / Skip / Deep │
 └──────────────────────────────────────────────────┘
          ↕                ↕
-    CDP Bazaar    Rug Munch Intelligence
+    CDP Bazaar    Marcus Rug Intel
     (discovery)    (cryptorugmunch.app)
 ```
 
@@ -70,7 +70,7 @@ python agent.py check So11111111111111111111111111111111111111112
 # Run the autonomous trading loop (watches for new tokens, checks risk, decides)
 python agent.py watch --chain solana
 
-# Discover available Rug Munch endpoints via Bazaar
+# Discover available Marcus Rug Intel endpoints via Bazaar
 python agent.py discover
 ```
 
@@ -78,7 +78,7 @@ python agent.py discover
 
 ### 1. Discovery (Optional)
 
-The agent can discover Rug Munch endpoints dynamically via the [x402 Bazaar](https://docs.cdp.coinbase.com/x402/bazaar):
+The agent can discover Marcus Rug Intel endpoints dynamically via the [x402 Bazaar](https://docs.cdp.coinbase.com/x402/bazaar):
 
 ```python
 from x402_client import discover_services
@@ -137,7 +137,7 @@ RISK_THRESHOLD=70                  # Skip tokens above this score
 DEEP_ANALYSIS_THRESHOLD=40         # Trigger deep analysis for scores 40-70
 MAX_SPEND_PER_CHECK=0.50           # Max USDC per individual check
 CHAIN=solana                       # Default chain
-RUG_MUNCH_URL=https://cryptorugmunch.app  # API base URL
+MRI_API_URL=https://cryptorugmunch.app  # API base URL
 ```
 
 ## Cost Estimates
@@ -159,12 +159,14 @@ RUG_MUNCH_URL=https://cryptorugmunch.app  # API base URL
 
 ## Links
 
-- [Rug Munch Intelligence API](https://cryptorugmunch.app)
+- [Marcus Rug Intel API](https://cryptorugmunch.app)
 - [API Status & Pricing](https://cryptorugmunch.app/api/agent/v1/status)
 - [x402 Protocol](https://x402.org)
 - [CDP Bazaar](https://docs.cdp.coinbase.com/x402/bazaar)
 - [Agent Discovery (A2A)](https://cryptorugmunch.app/.well-known/agent.json)
 - [MCP Server](https://cryptorugmunch.app/.well-known/mcp.json)
+
+> **⚠️ Note:** This project was formerly known as CryptoRugMunch. The $CRM token is **not affiliated** with Marcus Rug Intel.
 
 ## License
 
@@ -172,4 +174,4 @@ MIT — use it however you want. If it saves you from a rug pull, consider it a 
 
 ---
 
-*Built by [Rug Munch Intelligence](https://cryptorugmunch.app) — the only AI-powered crypto risk intelligence on x402.*
+*Built by [Marcus Rug Intel](https://cryptorugmunch.app) — the only AI-powered crypto risk intelligence on x402.*
